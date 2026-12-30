@@ -1,5 +1,5 @@
 # Squeezing Soft Rock Tunnels Database
-This repository accompanies the paper *A data-knowledge-driven risk assessment framework for squeezing tunnels based on a large-scale database* by Ruijia Li, Wenqi Ding, Haoyuan Li, Qingzhao Zhang, Chenzhen Qiao, and Fangyu Liu.
+This repository accompanies the paper *A data-knowledge-driven risk assessment framework for squeezing tunnels based on a large-scale database* by Ruijia Li, Wenqi Ding, Haoyuan Li, Qingzhao Zhang, Chenzhen Qiao, and Fangyu Liu. (https://link.springer.com/article/10.1007/s00603-026-06173-9)
 
 ## 1. Literature cases
 [Literature_Cases.xlsx] contains all 843 literature-derived cases used in the study. Appendix B, Table B1 provides examples from this portion of the database.
